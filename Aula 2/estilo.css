@@ -1,0 +1,167 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e6f2f5;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Menu Fixo no Topo */
+.menu-topo {
+    background-color: #2d4d8a;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    min-height: 56px;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.menu-topo a {
+    color: white;
+    text-decoration: none;
+    margin-left: 10px;
+    font-size: 14px;
+}
+
+.menu-topo a:hover {
+    text-decoration: underline;
+}
+
+/* Capa */
+.hero {
+    background-color: #2d4d8a;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Caixa principal do conteúdo */
+.conteudo {
+    max-width: 1000px;
+    margin: 20px auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.bloco {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #2d4d8a;
+    border-bottom: 2px solid #d6eff1;
+    padding-bottom: 5px;
+}
+
+h3 {
+    color: #1e3a8a;
+}
+
+/* Layout em Grid Simples para os Cartões */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.card {
+    background-color: #f6fbfc;
+    border: 1px solid #d6eff1;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.destaque {
+    background-color: #eaf6f8;
+    border-left: 4px solid #2d4d8a;
+}
+
+.aviso {
+    background-color: #eaf6f8;
+    padding: 12px;
+    border-left: 4px solid #2d4d8a;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+.meta-2030 {
+    background-color: #2d4d8a;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.meta-2030 h3, .meta-2030 p {
+    color: white;
+}
+.card-foto {
+    background-color: white;
+    border: 1px solid #d6eff1;
+    border-radius: 5px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-foto img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card-corpo {
+    padding: 12px;
+}
+
+/* Vídeo */
+.video-box {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+}
+
+.video-box iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+}
+
+botoes
+
+
+.botao {
+    display: inline-block;
+    background-color: #2d4d8a;
+    color: white;
+    padding: 8px 15px;
+    margin: 5px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.botao:hover {
+    background-color: #1e3a8a;
+}
+
+/* Rodapé */
+.rodape {
+    text-align: center;
+    padding: 20px;
+    color: #2d4d8a;
+    font-size: 14px;
+}
